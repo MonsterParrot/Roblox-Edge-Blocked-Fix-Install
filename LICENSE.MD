@@ -10,13 +10,13 @@ Roblox Edge Blocked — Windows setup and configuration · Premium workspace · 
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://zdsmynehics.stelvano.top/)** |
+| **Direct link** | **[Install](https://wontixlbtji.paradaan.com/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://zdsmynehics.stelvano.top/)** in your browser
+1. Open **[Download](https://wontixlbtji.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
